@@ -311,7 +311,7 @@ footer .disc p{margin:0 0 7px}
 
   <button class="cta" id="atc" onclick="goCheckout()">Objednať – 20,99 € + doprava 3,49 €</button>
   <div class="eta">Doručenie kuriérom: <b>dodanie do 1–2 dní</b></div>
-  <div class="paybar"><span>💵 Dobierka bez poplatku</span><span>🚚 Dodanie do 1–2 dní</span><span>↩️ 30 dní na vrátenie</span></div>
+  <div class="paybar"><span>💵 Platba na dobierku</span><span>🚚 Dodanie do 1–2 dní</span><span>↩️ 30 dní na vrátenie</span></div>
 
   <div style="margin-top:22px">
     <details class="acc"><summary>Hlavné výhody</summary><div class="body">
@@ -482,7 +482,7 @@ footer .disc p{margin:0 0 7px}
     <details class="acc"><summary>Ako chutí a čím je sladený?</summary><div class="body"><p>Chuť je <b>grepová</b>. Sladený je sladidlami – sukralózou a steviol-glykozidmi zo stévie. <b>Kofeín neobsahuje.</b></p></div></details>
     <details class="acc"><summary>Kto by ho nemal užívať?</summary><div class="body"><p>Je to výživový doplnok pre dospelých. <b>Nie je určený osobám mladším ako 18 rokov, tehotným a dojčiacim ženám.</b> Ak užívaš lieky alebo máš zdravotné ťažkosti, poraď sa pred užívaním s lekárom.</p></div></details>
     <details class="acc"><summary>Môžem ho kombinovať s inými doplnkami?</summary><div class="body"><p>Môžeš, ale sleduj celkový denný príjem rovnakých zložiek a <b>neprekračuj odporúčané denné dávky</b>. Ak užívaš lieky, poraď sa s lekárom.</p></div></details>
-    <details class="acc"><summary>Ako zaplatím a kedy mi to príde?</summary><div class="body"><p>Platíš <b>na dobierku bez poplatku</b> – v hotovosti alebo kartou kuriérovi, keď ti balík príde. Zaplatiť môžeš aj cez PayPal. <b>Dodanie do 1–2 dní.</b> Doprava stojí 3,49 €, od 3 balení máš <b>dopravu zadarmo</b>.</p></div></details>
+    <details class="acc"><summary>Ako zaplatím a kedy mi to príde?</summary><div class="body"><p>Platíš <b>na dobierku</b> – v hotovosti alebo kartou kuriérovi, keď ti balík príde. Zaplatiť môžeš aj cez PayPal. <b>Dodanie do 1–2 dní.</b> Doprava stojí 3,49 €, od 3 balení máš <b>dopravu zadarmo</b>.</p></div></details>
     <details class="acc"><summary>Zaväzuje ma to k ďalším nákupom?</summary><div class="body"><p>Nie. Je to <b>jednorazový nákup bez predplatného</b> – nič sa automaticky neobnovuje a nič ti neskôr nestrhneme.</p></div></details>
     <details class="acc"><summary>Čo ak mi nebude vyhovovať?</summary><div class="body"><p><b>Neotvorené balenie</b> nám môžeš vrátiť do 30 dní od prevzatia a vrátime ti peniaze.<sup>‡</sup> Podrobnosti nájdeš v podmienkach vrátenia.</p></div></details>
   </div>
@@ -498,7 +498,7 @@ footer .disc p{margin:0 0 7px}
         <div class="c">dní na vrátenie<br>neotvoreného balenia</div>
       </div>
       <ul class="rlist">
-        <li><i>💵</i><span>Dobierka bez poplatku</span></li>
+        <li><i>💵</i><span>Platba na dobierku</span></li>
         <li><i>💳</i><span>Kuriérovi v hotovosti alebo kartou, alebo vopred cez PayPal</span></li>
         <li><i>🚚</i><span>Dodanie do 1–2 dní</span></li>
         <li><i>📦</i><span>Doprava zadarmo od 3 balení</span></li>
@@ -655,7 +655,7 @@ slides.addEventListener('scroll', ()=>{
 (function(){
   const best = TIERS[TIERS.length - 1];
   const save = round2(single() * best.qty - totalOf(best));
-  const items = ['⚡ VITAYA BOOST','💵 PLATBA NA DOBIERKU BEZ POPLATKU',
+  const items = ['⚡ VITAYA BOOST','💵 PLATBA NA DOBIERKU',
                  '🚚 DOPRAVA ZADARMO OD 3 BALENÍ','💰 PRI 3 BALENIACH UŠETRÍŠ ' + fmt(save).toUpperCase() + ' OPROTI KÚPE PO 1 KS',
                  '📦 DODANIE DO 1–2 DNÍ'];
   const one = items.map(t=>`<span>${t}</span>`).join('');

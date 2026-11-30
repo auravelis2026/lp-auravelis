@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Vibračný budík na zápästie – zobudí ťa vibráciou namiesto zvonenia, partnera nezobudí | BUDNIK</title>
-<meta name="description" content="Náramok, ktorý ťa zobudí vibráciou na zápästí, nie zvonením. 3 úrovne intenzity, až 3 budíky, bez telefónu a aplikácie. Dobierka bez poplatku, dodanie do 1–2 dní.">
+<meta name="description" content="Náramok, ktorý ťa zobudí vibráciou na zápästí, nie zvonením. 3 úrovne intenzity, až 3 budíky, bez telefónu a aplikácie. Platba na dobierku, dodanie do 1–2 dní.">
 <meta name="robots" content="noindex,follow">
 <link rel="icon" href="https://lp.auravelis.eu/favicon-32.png" sizes="32x32" type="image/png">
 <link rel="icon" href="https://lp.auravelis.eu/favicon-16.png" sizes="16x16" type="image/png">
@@ -234,7 +234,7 @@ window.lpSlug = function(){
 </head>
 <body>
 
-<div class="ann">TICHO NAMIESTO ZVONENIA – <b>dobierka bez poplatku</b> · doprava zadarmo od 3 ks</div>
+<div class="ann">TICHO NAMIESTO ZVONENIA – <b>platba na dobierku</b> · doprava zadarmo od 3 ks</div>
 
 <div class="hero-d">
 <div class="wrap hero-media">
@@ -263,13 +263,13 @@ window.lpSlug = function(){
     <span class="pnow" id="p-now">34,99 €</span>
     <span class="psave" id="p-save" style="display:none"></span>
   </div>
-  <div class="pship" id="p-ship">+ doprava 3,49 € · platba na dobierku bez poplatku</div>
+  <div class="pship" id="p-ship">+ doprava 3,49 € · platba na dobierku</div>
 
   <div class="qh">Vyber si množstvo</div>
   <div class="qopts" id="qopts"></div>
 
   <button class="atc" id="atc" type="button" onclick="kupi()">OBJEDNAŤ – 34,99 € + doprava 3,49 €</button>
-  <span class="paylink">Dobierka bez poplatku alebo PayPal · dodanie do 1–2 dní</span>
+  <span class="paylink">Platba na dobierku alebo PayPal · dodanie do 1–2 dní</span>
 
   <ul class="ticks">
     <li>Vibrácia na zápästí namiesto zvonenia, ktoré zobudí celú izbu</li>
@@ -324,7 +324,7 @@ window.lpSlug = function(){
     <details>
       <summary>Doručenie a vrátenie</summary>
       <div class="ab">
-        <p>Dodanie do <b>1–2 dní</b> kuriérom na celom Slovensku. Platíš <b>na dobierku bez poplatku</b> – v hotovosti alebo kartou kuriérovi, až keď ti doručí balík – alebo vopred cez PayPal.</p>
+        <p>Dodanie do <b>1–2 dní</b> kuriérom na celom Slovensku. Platíš <b>na dobierku</b> – v hotovosti alebo kartou kuriérovi, až keď ti doručí balík – alebo vopred cez PayPal.</p>
         <p>Doprava stojí 3,49 €, pri objednávke 3 a viac kusov je zadarmo. Od kúpy môžeš odstúpiť do 30 dní bez udania dôvodu, zákonná záruka je 24 mesiacov.</p>
       </div>
     </details>
@@ -452,7 +452,7 @@ window.lpSlug = function(){
       <details><summary>Čo je v balení?</summary>
         <div class="ab"><p>Náramok BUDNIK a magnetická nabíjačka s USB káblom.</p></div></details>
       <details><summary>Ako zaplatím a kedy príde balík?</summary>
-        <div class="ab"><p>Na dobierku bez poplatku – kuriérovi v hotovosti alebo kartou, až keď ti doručí balík. Zaplatiť môžeš aj vopred cez PayPal. Dodanie do 1–2 dní, doprava stojí 3,49 € a pri objednávke 3 a viac kusov je zadarmo.</p></div></details>
+        <div class="ab"><p>Na dobierku – kuriérovi v hotovosti alebo kartou, až keď ti doručí balík. Zaplatiť môžeš aj vopred cez PayPal. Dodanie do 1–2 dní, doprava stojí 3,49 € a pri objednávke 3 a viac kusov je zadarmo.</p></div></details>
       <details><summary>Čo ak mi nebude vyhovovať?</summary>
         <div class="ab"><p>Do 30 dní od prevzatia môžeš od kúpy odstúpiť bez udania dôvodu a vrátime ti peniaze. Na náramok sa vzťahuje zákonná 24-mesačná záruka.</p></div></details>
       <details><summary>Kto je predávajúci?</summary>
@@ -539,7 +539,7 @@ function syncPrice(){
   var ps = document.getElementById('p-save');
   if (save > 0){ ps.textContent = 'UŠETRÍŠ ' + fmt(save); ps.style.display = ''; } else { ps.style.display = 'none'; }
   document.getElementById('p-ship').textContent =
-    (ship ? '+ doprava ' + SHIP_CHARGE : 'Doprava zadarmo') + ' · platba na dobierku bez poplatku';
+    (ship ? '+ doprava ' + SHIP_CHARGE : 'Doprava zadarmo') + ' · platba na dobierku';
   document.getElementById('atc').textContent = 'OBJEDNAŤ – ' + fmt(total) + (ship ? ' + doprava ' + SHIP_CHARGE : ' · doprava zadarmo');
   document.getElementById('satc-price').textContent = fmt(total) + (ship ? ' + doprava ' + SHIP_CHARGE : ' · doprava zadarmo');
 }

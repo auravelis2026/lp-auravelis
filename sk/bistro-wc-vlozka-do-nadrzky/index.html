@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="robots" content="noindex,follow">
 <title>WC čistič do splachovacej nádržky – do misy nič nelievaš | BISTRO</title>
-<meta name="description" content="BISTRO stojí na dne splachovacej nádržky: vložíš ho bez náradia, pod vekom ho nevidno a do misy nič nelievaš. Platba na dobierku bez poplatku, dodanie do 1–2 dní.">
+<meta name="description" content="BISTRO stojí na dne splachovacej nádržky: vložíš ho bez náradia, pod vekom ho nevidno a do misy nič nelievaš. Platba na dobierku, dodanie do 1–2 dní.">
 <link rel="icon" href="https://lp.auravelis.eu/favicon-32.png" sizes="32x32" type="image/png">
 <link rel="icon" href="https://lp.auravelis.eu/favicon-16.png" sizes="16x16" type="image/png">
 <link rel="apple-touch-icon" href="https://lp.auravelis.eu/apple-touch-icon.png">
@@ -233,7 +233,7 @@ window.lpSlug = function(){
 </head>
 <body>
 
-<div class="announce">Platba na dobierku bez poplatku &nbsp;|&nbsp; 30 dní na vrátenie</div>
+<div class="announce">Platba na dobierku &nbsp;|&nbsp; 30 dní na vrátenie</div>
 
 <div class="hero-d"><div class="hero-media">
 
@@ -332,7 +332,7 @@ window.lpSlug = function(){
     <div class="bcard"><div class="ic">🚚</div><h3>Doručenie po celom Slovensku</h3>
       <p>Dodanie do 1–2 dní kuriérom. Doprava stojí 3,49 €, od 3 kusov je zadarmo.</p></div>
     <div class="bcard"><div class="ic">💵</div><h3>Platba na dobierku</h3>
-      <p>Platíš kuriérovi pri prevzatí, v hotovosti alebo kartou, bez poplatku. Alebo vopred cez PayPal.</p></div>
+      <p>Platíš kuriérovi pri prevzatí, v hotovosti alebo kartou. Alebo vopred cez PayPal.</p></div>
   </div>
 </section>
 
@@ -414,7 +414,7 @@ window.lpSlug = function(){
       <details><summary>Je to dezinfekčný prostriedok?</summary><div class="ans">Nie. BISTRO nie je dezinfekčný prostriedok a bežné upratovanie kúpeľne nenahrádza.</div></details>
     </div>
     <div class="fcol">
-      <details><summary>Ako zaplatím?</summary><div class="ans">Na dobierku bez poplatku – kuriérovi v hotovosti alebo kartou, až keď ti doručí balík. Zaplatiť môžeš aj vopred cez PayPal.</div></details>
+      <details><summary>Ako zaplatím?</summary><div class="ans">Na dobierku – kuriérovi v hotovosti alebo kartou, až keď ti doručí balík. Zaplatiť môžeš aj vopred cez PayPal.</div></details>
       <details><summary>Koľko stojí doprava a kedy príde balík?</summary><div class="ans">Doprava stojí 3,49 €, pri objednávke 3 a viac kusov je zadarmo. Dodanie do 1–2 dní kuriérom na tvoju adresu.</div></details>
       <details><summary>Čo ak si to rozmyslím?</summary><div class="ans">Do 30 dní od prevzatia môžeš od kúpy odstúpiť bez udania dôvodu. Výrobok nám pošli späť a vrátime ti peniaze; poštovné za spätnú zásielku hradíš ty. Na výrobok platí záruka 24 mesiacov.</div></details>
     </div>
@@ -485,8 +485,8 @@ function pick(i){
   var free = t.qty >= FREE_SHIP_FROM;
   document.getElementById('ctatotal').innerHTML = money(total) + '<small>' + (free ? 'doprava zadarmo' : '+ doprava 3,49 €') + '</small>';
   document.getElementById('shipnote').innerHTML = free
-    ? '<b>Doprava zadarmo.</b> Platíš na dobierku bez poplatku – kuriérovi v hotovosti alebo kartou – alebo cez PayPal. Dodanie do 1–2 dní.'
-    : 'Doprava 3,49 €, od 3 kusov je zadarmo. Platíš na dobierku bez poplatku – kuriérovi v hotovosti alebo kartou – alebo cez PayPal. Dodanie do 1–2 dní.';
+    ? '<b>Doprava zadarmo.</b> Platíš na dobierku – kuriérovi v hotovosti alebo kartou – alebo cez PayPal. Dodanie do 1–2 dní.'
+    : 'Doprava 3,49 €, od 3 kusov je zadarmo. Platíš na dobierku – kuriérovi v hotovosti alebo kartou – alebo cez PayPal. Dodanie do 1–2 dní.';
 }
 
 function cartLines(qty){
@@ -534,7 +534,7 @@ function jump(i){ slides.scrollTo({left:i*slides.clientWidth, behavior:'smooth'}
 });
 
 (function(){
-  var chips = ['Platba na dobierku bez poplatku','Do misy nič nelievaš','Bez elektriny a batérií',
+  var chips = ['Platba na dobierku','Do misy nič nelievaš','Bez elektriny a batérií',
     'Vložíš ho bez náradia','Pod vekom ho nevidno','30 dní na vrátenie','Dodanie do 1–2 dní','Od 3 kusov doprava zadarmo'];
   var one = chips.map(function(c){ return '<span>'+c+'</span>'; }).join('');
   document.getElementById('mqi').innerHTML = one + one;
