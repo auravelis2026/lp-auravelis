@@ -270,7 +270,7 @@ window.lpSlug = function(){
 
   
   <div class="prow">
-    <span class="p-now" id="pNow">11,99 €</span>
+    <span class="p-now" id="pNow">19,99 €</span>
     <span class="p-unit">/ pár</span>
     <span class="p-badge paid" id="pBadge">+ doprava 3,49 €</span>
   </div>
@@ -297,7 +297,7 @@ window.lpSlug = function(){
       <div class="b">
         <h4 id="bumpH">+1 pár TOPLIN navyše</h4>
         <p>Jeden pár do čižiem, druhý do tenisiek — nemusíš ich každé ráno prekladať z obuvi do obuvi.</p>
-        <div class="pp"><b id="bumpP">+ 4,99 €</b><span id="bumpS"></span></div>
+        <div class="pp"><b id="bumpP">+ 8,99 €</b><span id="bumpS"></span></div>
         <label><input type="checkbox" id="bump" onchange="onBump(this.checked)"> <span id="bumpL">Pridať do objednávky</span></label>
       </div>
     </div>
@@ -470,7 +470,7 @@ window.lpSlug = function(){
 <section class="satc" id="satc" style="display:none">
   <div class="i">
     <div class="t">TOPLIN | Zimné termo vložky</div>
-    <div class="p" id="sPrice">11,99 €</div>
+    <div class="p" id="sPrice">19,99 €</div>
   </div>
   <button type="button" id="satcBtn" onclick="goCheckout()">Objednať</button>
 </section>
@@ -478,34 +478,34 @@ window.lpSlug = function(){
 <script>
 
 const VARIANTS = [
-  {qty:1, opt:"35-36", unit:11.99, variantId:"59436378849611"},
-  {qty:1, opt:"37-38", unit:11.99, variantId:"59436378882379"},
-  {qty:1, opt:"39-40", unit:11.99, variantId:"59436378915147"},
-  {qty:1, opt:"41-42", unit:11.99, variantId:"59436378947915"},
-  {qty:1, opt:"43-44", unit:11.99, variantId:"59436378980683"},
-  {qty:1, opt:"45-46", unit:11.99, variantId:"59493756731723"},
-  {qty:1, opt:"47-48", unit:11.99, variantId:"59493756764491"},
-  {qty:2, opt:"35-36", unit:8.49, variantId:"59436379013451"},
-  {qty:2, opt:"37-38", unit:8.49, variantId:"59436379046219"},
-  {qty:2, opt:"39-40", unit:8.49, variantId:"59436379078987"},
-  {qty:2, opt:"41-42", unit:8.49, variantId:"59436379111755"},
-  {qty:2, opt:"43-44", unit:8.49, variantId:"59436379144523"},
-  {qty:2, opt:"45-46", unit:8.49, variantId:"59493756797259"},
-  {qty:2, opt:"47-48", unit:8.49, variantId:"59493756830027"},
-  {qty:3, opt:"35-36", unit:6.99, variantId:"59436379177291"},
-  {qty:3, opt:"37-38", unit:6.99, variantId:"59436379210059"},
-  {qty:3, opt:"39-40", unit:6.99, variantId:"59436379242827"},
-  {qty:3, opt:"41-42", unit:6.99, variantId:"59436379275595"},
-  {qty:3, opt:"43-44", unit:6.99, variantId:"59436379308363"},
-  {qty:3, opt:"45-46", unit:6.99, variantId:"59493756862795"},
-  {qty:3, opt:"47-48", unit:6.99, variantId:"59493756895563"},
-  {qty:4, opt:"35-36", unit:6.29, variantId:"59436379341131"},
-  {qty:4, opt:"37-38", unit:6.29, variantId:"59436379373899"},
-  {qty:4, opt:"39-40", unit:6.29, variantId:"59436379406667"},
-  {qty:4, opt:"41-42", unit:6.29, variantId:"59436379439435"},
-  {qty:4, opt:"43-44", unit:6.29, variantId:"59436379472203"},
-  {qty:4, opt:"45-46", unit:6.29, variantId:"59493756928331"},
-  {qty:4, opt:"47-48", unit:6.29, variantId:"59493756961099"}
+  {qty:1, opt:"35-36", unit:19.99, variantId:"59436378849611"},
+  {qty:1, opt:"37-38", unit:19.99, variantId:"59436378882379"},
+  {qty:1, opt:"39-40", unit:19.99, variantId:"59436378915147"},
+  {qty:1, opt:"41-42", unit:19.99, variantId:"59436378947915"},
+  {qty:1, opt:"43-44", unit:19.99, variantId:"59436378980683"},
+  {qty:1, opt:"45-46", unit:19.99, variantId:"59493756731723"},
+  {qty:1, opt:"47-48", unit:19.99, variantId:"59493756764491"},
+  {qty:2, opt:"35-36", unit:14.49, variantId:"59436379013451"},
+  {qty:2, opt:"37-38", unit:14.49, variantId:"59436379046219"},
+  {qty:2, opt:"39-40", unit:14.49, variantId:"59436379078987"},
+  {qty:2, opt:"41-42", unit:14.49, variantId:"59436379111755"},
+  {qty:2, opt:"43-44", unit:14.49, variantId:"59436379144523"},
+  {qty:2, opt:"45-46", unit:14.49, variantId:"59493756797259"},
+  {qty:2, opt:"47-48", unit:14.49, variantId:"59493756830027"},
+  {qty:3, opt:"35-36", unit:11.99, variantId:"59436379177291"},
+  {qty:3, opt:"37-38", unit:11.99, variantId:"59436379210059"},
+  {qty:3, opt:"39-40", unit:11.99, variantId:"59436379242827"},
+  {qty:3, opt:"41-42", unit:11.99, variantId:"59436379275595"},
+  {qty:3, opt:"43-44", unit:11.99, variantId:"59436379308363"},
+  {qty:3, opt:"45-46", unit:11.99, variantId:"59493756862795"},
+  {qty:3, opt:"47-48", unit:11.99, variantId:"59493756895563"},
+  {qty:4, opt:"35-36", unit:10.49, variantId:"59436379341131"},
+  {qty:4, opt:"37-38", unit:10.49, variantId:"59436379373899"},
+  {qty:4, opt:"39-40", unit:10.49, variantId:"59436379406667"},
+  {qty:4, opt:"41-42", unit:10.49, variantId:"59436379439435"},
+  {qty:4, opt:"43-44", unit:10.49, variantId:"59436379472203"},
+  {qty:4, opt:"45-46", unit:10.49, variantId:"59493756928331"},
+  {qty:4, opt:"47-48", unit:10.49, variantId:"59493756961099"}
 ];
 const BASE = "https://sk.auravelis.eu";
 const FREE_SHIP_QTY = 3, SHIP_CODE = "BUNDLE3_SK_SHIP", SHIP_C = 349;   
