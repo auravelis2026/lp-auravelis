@@ -17,6 +17,7 @@ n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;
 n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;
 t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,
 document,'script','https://connect.facebook.net/en_US/fbevents.js');
+try{var __lc=JSON.parse(localStorage.getItem('lp_consent')||'null');fbq('consent',(__lc&&__lc.v===1&&__lc.m&&Date.now()-__lc.t<180*864e5)?'grant':'revoke');}catch(e){fbq('consent','revoke');}
 fbq('init','2998847860469004');
 fbq('track','PageView');
 </script>
@@ -533,5 +534,6 @@ try{fbq('track','ViewContent',{content_type:'product',content_name:document.titl
   },true);
 })();
 </script>
+<script src="https://lp.auravelis.eu/consent.js?v=1" defer></script>
 </body>
 </html>
