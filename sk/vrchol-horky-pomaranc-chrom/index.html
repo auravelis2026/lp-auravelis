@@ -564,7 +564,7 @@ function __atc(u){try{fbq('track','AddToCart',{content_type:'product',num_items:
 function __pass(u){try{var q=new URLSearchParams(location.search),add=[];['utm_source','utm_medium','utm_campaign','utm_content','utm_term','fbclid'].forEach(function(k){var v=q.get(k);if(v){try{sessionStorage.setItem('lp_'+k,v)}catch(e){}}else{try{v=sessionStorage.getItem('lp_'+k)}catch(e){}}if(v&&!new RegExp('[?&]'+k+'=').test(u))add.push(k+'='+encodeURIComponent(String(v).slice(0,300)));});if(add.length)u+=(u.indexOf('?')>-1?'&':'?')+add.join('&');}catch(e){}return u;}
 function __vcid(){try{var L=(typeof TIERS!=='undefined'?TIERS:OPTS);return String(L[0].variantId);}catch(e){return '';}}
 function __vcval(){try{return __price(__vcid());}catch(e){return 0;}}
-function __go(u){u=__pass(__dec(u));__atc(u);__ic(u);setTimeout(function(){location.href=u;},200);}
+function __go(u){u=__attrs(__pass(__dec(u)));__atc(u);__ic(u);setTimeout(function(){location.href=u;},200);}
 document.addEventListener('click',function(e){
   var a=e.target&&e.target.closest?e.target.closest('a[href*="/cart/"]'):null;
   if(a){__atc(a.href);__ic(a.href);}
@@ -605,6 +605,20 @@ try{fbq('track','ViewContent',{content_type:'product',content_ids:[__vcid()],con
     if(a && SLUG) pev('LPC_'+SK);
   },true);
 })();
+</script>
+<script>
+(function(){try{var q=new URLSearchParams(location.search);[['fbclid','lp_fbclid'],['utm_content','lp_utm_content'],['utm_campaign','lp_utm_campaign']].forEach(function(p){var v=q.get(p[0]);if(v){try{sessionStorage.setItem(p[1],String(v).slice(0,300));}catch(e){}}});}catch(e){}})();
+function __ss(k){try{return sessionStorage.getItem(k)||'';}catch(e){return '';}}
+function __ck(n){var m=document.cookie.match(new RegExp('(?:^|; )'+n+'=([^;]*)'));return m?decodeURIComponent(m[1]):'';}
+function __attrs(u){try{
+var fbclid=(new URLSearchParams(location.search)).get('fbclid')||__ss('lp_fbclid')||'';
+var fbp=__ck('_fbp'), fbc=__ck('_fbc');
+if(!fbc && fbclid){ fbc='fb.1.'+Date.now()+'.'+fbclid; }
+var a={fbp:fbp,fbc:fbc,fbclid:fbclid,ua:navigator.userAgent.slice(0,200),src:location.href.slice(0,300),
+utm_content:__ss('lp_utm_content'),utm_campaign:__ss('lp_utm_campaign')};
+var add=[];for(var k in a){if(a[k])add.push('attributes%5B'+k+'%5D='+encodeURIComponent(a[k]));}
+if(add.length)u+=(u.indexOf('?')>-1?'&':'?')+add.join('&');
+}catch(e){}return u;}
 </script>
 </body>
 </html>

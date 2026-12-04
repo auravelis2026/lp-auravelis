@@ -558,7 +558,7 @@ function __pass(u){try{var q=new URLSearchParams(location.search),add=[];['utm_s
 function __atc(u){try{fbq('track','AddToCart',{content_type:'product',num_items:__cq(u),value:__cv(u),currency:'EUR',content_ids:__ids(u)});}catch(e){}}
 function __ic(u){try{fbq('track','InitiateCheckout',{content_type:'product',num_items:__cq(u),value:__cv(u),currency:'EUR',content_ids:__ids(u)});}catch(e){}}
 function __lpc(){try{var s=window.lpSlug();if(s)fbq('trackCustom','LPC_'+s.replace(/-/g,'_'),Object.assign({content_name:s},__utm));}catch(e){}}
-function __go(u){u=__pass(u);__atc(u);__ic(u);__lpc();setTimeout(function(){location.href=u;},200);}
+function __go(u){u=__attrs(__pass(u));__atc(u);__ic(u);__lpc();setTimeout(function(){location.href=u;},200);}
 try{var _v0=VARIANTS[0];fbq('track','ViewContent',{content_type:'product',content_ids:[String(_v0.variantId||'')],content_name:document.title,value:_v0.unit,currency:'EUR'});}catch(e){}
 
 (function(){
@@ -592,6 +592,20 @@ try{var _v0=VARIANTS[0];fbq('track','ViewContent',{content_type:'product',conten
   if(SLUG) pev('LPV_'+SK);
   setTimeout(function(){ if(SLUG) pev('LPE_'+SK); },30000);
 })();
+</script>
+<script>
+(function(){try{var q=new URLSearchParams(location.search);[['fbclid','lp_fbclid'],['utm_content','lp_utm_content'],['utm_campaign','lp_utm_campaign']].forEach(function(p){var v=q.get(p[0]);if(v){try{sessionStorage.setItem(p[1],String(v).slice(0,300));}catch(e){}}});}catch(e){}})();
+function __ss(k){try{return sessionStorage.getItem(k)||'';}catch(e){return '';}}
+function __ck(n){var m=document.cookie.match(new RegExp('(?:^|; )'+n+'=([^;]*)'));return m?decodeURIComponent(m[1]):'';}
+function __attrs(u){try{
+var fbclid=(new URLSearchParams(location.search)).get('fbclid')||__ss('lp_fbclid')||'';
+var fbp=__ck('_fbp'), fbc=__ck('_fbc');
+if(!fbc && fbclid){ fbc='fb.1.'+Date.now()+'.'+fbclid; }
+var a={fbp:fbp,fbc:fbc,fbclid:fbclid,ua:navigator.userAgent.slice(0,200),src:location.href.slice(0,300),
+utm_content:__ss('lp_utm_content'),utm_campaign:__ss('lp_utm_campaign')};
+var add=[];for(var k in a){if(a[k])add.push('attributes%5B'+k+'%5D='+encodeURIComponent(a[k]));}
+if(add.length)u+=(u.indexOf('?')>-1?'&':'?')+add.join('&');
+}catch(e){}return u;}
 </script>
 </body>
 </html>

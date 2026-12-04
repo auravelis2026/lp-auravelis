@@ -264,6 +264,20 @@ var VARIANTS=[{qty:1,unit:29.99,variantId:"59493508809035"},{qty:2,unit:24.99,va
 </div>
 
 <script>window.CFG={"market": "sk", "currency": "EUR", "money": {"symbol": "€", "pos": "after", "space": true, "dec": ",", "thou": " "}, "unit": 29.99, "tiers": [{"qty": 1, "price": 29.99, "variantId": "59493508809035", "cartQty": 1, "code": "", "giftNote": ""}, {"qty": 2, "price": 49.98, "variantId": "59493508841803", "cartQty": 2, "code": "BUNDLE2_SK_SHIP", "giftNote": ""}, {"qty": 3, "price": 62.97, "variantId": "59493508874571", "cartQty": 3, "code": "BUNDLE3_SK_SHIP", "giftNote": "Mini Box (6 testov) zadarmo"}], "defaultTier": 0, "freeShipFromQty": 2, "checkoutBase": "https://sk.auravelis.eu", "noteKey": "Darček", "pixelId": "2998847860469004", "t": {"cta": "Chcem NAILGUARD · {total}", "cta_sticky": "Objednať · {total}", "not_connected": "Objednávka zatiaľ nie je prepojená s obchodom."}, "tierNames": ["1 balenie", "2 balenia", "3 balenia"]};</script>
-<script src="assets/site.js?v=2" defer></script>
+<script src="assets/site.js?v=3" defer></script>
+<script>
+(function(){try{var q=new URLSearchParams(location.search);[['fbclid','lp_fbclid'],['utm_content','lp_utm_content'],['utm_campaign','lp_utm_campaign']].forEach(function(p){var v=q.get(p[0]);if(v){try{sessionStorage.setItem(p[1],String(v).slice(0,300));}catch(e){}}});}catch(e){}})();
+function __ss(k){try{return sessionStorage.getItem(k)||'';}catch(e){return '';}}
+function __ck(n){var m=document.cookie.match(new RegExp('(?:^|; )'+n+'=([^;]*)'));return m?decodeURIComponent(m[1]):'';}
+function __attrs(u){try{
+var fbclid=(new URLSearchParams(location.search)).get('fbclid')||__ss('lp_fbclid')||'';
+var fbp=__ck('_fbp'), fbc=__ck('_fbc');
+if(!fbc && fbclid){ fbc='fb.1.'+Date.now()+'.'+fbclid; }
+var a={fbp:fbp,fbc:fbc,fbclid:fbclid,ua:navigator.userAgent.slice(0,200),src:location.href.slice(0,300),
+utm_content:__ss('lp_utm_content'),utm_campaign:__ss('lp_utm_campaign')};
+var add=[];for(var k in a){if(a[k])add.push('attributes%5B'+k+'%5D='+encodeURIComponent(a[k]));}
+if(add.length)u+=(u.indexOf('?')>-1?'&':'?')+add.join('&');
+}catch(e){}return u;}
+</script>
 </body>
 </html>

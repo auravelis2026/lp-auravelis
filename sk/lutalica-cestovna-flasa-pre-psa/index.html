@@ -832,7 +832,7 @@ function goCheckout(){
       var _s = window.lpSlug();                      // sanitised — see lpSlug()
       if (_s) fbq('trackCustom','LPC_' + _s.replace(/-/g,'_'), {content_name:_s});
     }catch(e){}
-    location.href = url; return;
+    location.href = __attrs(url); return;
   }
   alert(CFG.labels.notConnected + '\n\n' + CFG.tiers[selected].name);
 }
@@ -933,6 +933,20 @@ try{
     content_name: document.title, currency: (({'€':'EUR','Kč':'CZK','Ft':'HUF'})[CFG.currency] || CFG.currency), value: t0.qty * t0.unit
   });
 }catch(e){}
+</script>
+<script>
+(function(){try{var q=new URLSearchParams(location.search);[['fbclid','lp_fbclid'],['utm_content','lp_utm_content'],['utm_campaign','lp_utm_campaign']].forEach(function(p){var v=q.get(p[0]);if(v){try{sessionStorage.setItem(p[1],String(v).slice(0,300));}catch(e){}}});}catch(e){}})();
+function __ss(k){try{return sessionStorage.getItem(k)||'';}catch(e){return '';}}
+function __ck(n){var m=document.cookie.match(new RegExp('(?:^|; )'+n+'=([^;]*)'));return m?decodeURIComponent(m[1]):'';}
+function __attrs(u){try{
+var fbclid=(new URLSearchParams(location.search)).get('fbclid')||__ss('lp_fbclid')||'';
+var fbp=__ck('_fbp'), fbc=__ck('_fbc');
+if(!fbc && fbclid){ fbc='fb.1.'+Date.now()+'.'+fbclid; }
+var a={fbp:fbp,fbc:fbc,fbclid:fbclid,ua:navigator.userAgent.slice(0,200),src:location.href.slice(0,300),
+utm_content:__ss('lp_utm_content'),utm_campaign:__ss('lp_utm_campaign')};
+var add=[];for(var k in a){if(a[k])add.push('attributes%5B'+k+'%5D='+encodeURIComponent(a[k]));}
+if(add.length)u+=(u.indexOf('?')>-1?'&':'?')+add.join('&');
+}catch(e){}return u;}
 </script>
 </body>
 </html>

@@ -42,7 +42,7 @@
       if (t.code) q.push('discount=' + encodeURIComponent(t.code));
       return u + (q.length ? '?' + q.join('&') : '');
     }
-    location.href = cartUrl(t);
+    location.href = (window.__attrs ? window.__attrs(cartUrl(t)) : cartUrl(t));
   }
   $('#atc').addEventListener('click', function () { checkout('main'); });
   $('#atc-up').addEventListener('click', function () { pick(C.tiers.length - 1); checkout('upsell'); });

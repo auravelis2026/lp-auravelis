@@ -46,7 +46,7 @@
       if (t.code) q.push('discount=' + encodeURIComponent(t.code));
       return u + (q.length ? '?' + q.join('&') : '');
     }
-    location.href = cartUrl(t);
+    location.href = (window.__attrs ? window.__attrs(cartUrl(t)) : cartUrl(t));
   }
   $('#cta-main').addEventListener('click', function () { checkout('main'); });
   $('#cta-sticky').addEventListener('click', function () { fire('LP_StickyCTA', {}, true); checkout('sticky'); });
